@@ -1,0 +1,300 @@
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fffaf3;
+    color: #35251f;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #ffffff;
+}
+
+.logo {
+    font-size: 28px;
+    color: #35251f;
+}
+
+.logo span {
+    color: #f28c45;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #35251f;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #f28c45;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 8%;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background-color: #fce8d5;
+}
+
+/* Background image */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: -10px;
+    background-image: url("images/pet.jpg");
+    background-size: cover;
+    background-position: center;
+    filter: blur(4px);
+    z-index: 0;
+}
+
+/* Dark overlay */
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(30, 18, 12, 0.45);
+    z-index: -1;
+}
+
+/* Keep content visible */
+.hero-content,
+.hero-email {
+    position: relative;
+    z-index: 1;
+}
+.hero-email {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    margin-left: auto;
+    margin-right: 30px;
+}
+.hero-email .email-subtitle {
+    color: #542719;
+}
+
+.hero-email h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.hero-email p {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.hero-email a {
+    color: #f28c45;
+    text-decoration: none;
+    font-weight: bold;
+}
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #7b1e1e;
+}
+
+.hero h1 span {
+    color: #ffffff;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 40px;
+    color: #f5e6d3;
+}
+
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background-color: #f28c45;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #d96d29;
+    transform: translateY(-3px);
+}
+
+/* Pet Section */
+.pets-section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.pets-section h2,
+.about h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 40px;
+}
+
+/* Pet Cards */
+.pet-container {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.pet-card {
+    width: 320px;
+    background-color: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.pet-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.13);
+}
+
+.pet-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.pet-info {
+    padding: 22px;
+}
+
+.pet-info h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.pet-info p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.adopt-btn {
+    display: inline-block;
+    background-color: #f28c45;
+    color: white;
+    text-decoration: none;
+    padding: 11px 24px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.adopt-btn:hover {
+    background-color: #d96d29;
+}
+
+/* About Section */
+.about {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: #fce8d5;
+}
+
+.about p {
+    max-width: 650px;
+    margin: 15px auto 0;
+    line-height: 1.8;
+    color: #66534a;
+}
+
+/* Footer */
+footer {
+    background-color: #35251f;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    line-height: 2;
+}
+
+/* Responsive Design */
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .navbar ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 350px;
+        padding: 45px 6%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .pets-section h2,
+    .about h2 {
+        font-size: 27px;
+    }
+.hero {
+    flex-direction: column;
+    gap: 30px;
+}
+
+.hero-email {
+    margin-left: 0;
+    width: 100%;
+}
+    .pet-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
